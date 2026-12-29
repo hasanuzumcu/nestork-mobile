@@ -2,6 +2,14 @@
 
 **Nestork**, [Nestork Backend API](https://github.com/hasanuzumcu/nestork-backend) ile haberleşen, kullanıcıların konut bilgilerini girerek yapay zeka destekli piyasa değeri tahmini ve SHAP tabanlı faktör analizi almasını sağlayan çapraz platform (iOS / Android / Web) mobil uygulamasıdır.
 
+## Ekran Görüntüleri
+
+<p align="center">
+  <img src="screenshots/form.png" alt="Taşınmaz Bilgi Formu" width="260" />
+  <img src="screenshots/result.png" alt="Fiyat Tahmini ve SHAP Analizi" width="260" />
+  <img src="screenshots/dark_mode.png" alt="Gece Modu" width="260" />
+</p>
+
 ## Özellikler
 
 - **Dinamik Konum Seçimi:** Türkiye'nin 81 ili ve büyükşehirler için dinamik ilçe seçimi.
