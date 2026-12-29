@@ -5,9 +5,9 @@
 ## Ekran Görüntüleri
 
 <p align="center">
-  <img src="screenshots/form.png" alt="Taşınmaz Bilgi Formu" width="260" />
-  <img src="screenshots/result.png" alt="Fiyat Tahmini ve SHAP Analizi" width="260" />
-  <img src="screenshots/dark_mode.png" alt="Gece Modu" width="260" />
+  <img src="screenshots/form.heic" alt="Taşınmaz Bilgi Formu" width="260" />
+  <img src="screenshots/result.heic" alt="Fiyat Tahmini ve SHAP Analizi" width="260" />
+  <img src="screenshots/dark_mode.heic" alt="Gece Modu" width="260" />
 </p>
 
 ## Özellikler
